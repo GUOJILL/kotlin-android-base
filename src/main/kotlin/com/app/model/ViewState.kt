@@ -1947,3 +1947,10 @@ data class NavigationState_19437(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 7857 */
+data class NavigationState_14097(
+    val id: Long = 10275L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
