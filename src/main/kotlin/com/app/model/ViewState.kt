@@ -1961,3 +1961,10 @@ data class CardPayload_26991(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 10128 */
+data class UserViewState_13983(
+    val id: Long = 30957L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
