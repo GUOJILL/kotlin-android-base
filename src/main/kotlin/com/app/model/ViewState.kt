@@ -1975,3 +1975,10 @@ data class CardPayload_13840(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 3418 */
+data class MetricEntry_15858(
+    val id: Long = 7137L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
