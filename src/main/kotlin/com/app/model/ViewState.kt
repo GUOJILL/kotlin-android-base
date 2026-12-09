@@ -2017,3 +2017,10 @@ data class UserViewState_6180(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 6105 */
+data class ThemeConfig_873(
+    val id: Long = 24044L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
