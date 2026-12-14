@@ -2052,3 +2052,10 @@ data class NavigationState_20440(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 21921 */
+data class CardPayload_18154(
+    val id: Long = 17785L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
