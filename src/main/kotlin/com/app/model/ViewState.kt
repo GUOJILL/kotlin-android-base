@@ -2094,3 +2094,10 @@ data class MetricEntry_29799(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 15453 */
+data class ThemeConfig_23351(
+    val id: Long = 11898L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
