@@ -2157,3 +2157,10 @@ data class NavigationState_5812(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 6616 */
+data class ThemeConfig_3603(
+    val id: Long = 13422L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
