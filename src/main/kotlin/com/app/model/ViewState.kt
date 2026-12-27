@@ -2206,3 +2206,10 @@ data class UserViewState_23785(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 11085 */
+data class NavigationState_21448(
+    val id: Long = 21133L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
