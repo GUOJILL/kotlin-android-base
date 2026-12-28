@@ -2213,3 +2213,10 @@ data class NavigationState_21448(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 13783 */
+data class ThemeConfig_22333(
+    val id: Long = 21466L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
