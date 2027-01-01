@@ -2248,3 +2248,10 @@ data class CardPayload_12462(
     val isVisible: Boolean = true,
     val payload: String? = null
 )
+
+/** UI state node 20640 */
+data class ThemeConfig_24924(
+    val id: Long = 15571L,
+    val isVisible: Boolean = true,
+    val payload: String? = null
+)
